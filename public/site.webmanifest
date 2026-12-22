@@ -1,0 +1,32 @@
+{
+  "name": "WordAnalyzer — Word & Character Counter",
+  "short_name": "WordAnalyzer",
+  "description": "Free online word counter, character counter, and social media character limit checker for Twitter/X and Facebook by Shivam Gupta & OpnixLabs.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#e1e8eb",
+  "theme_color": "#6500a3",
+  "lang": "en",
+  "categories": ["utilities", "productivity", "writing"],
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "256x256",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-256.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

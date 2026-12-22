@@ -27,6 +27,7 @@ export default function TextArea({ value, action }) {
         value={value}
         onChange={handleChange}
         placeholder="Enter your text"
+        aria-label="Text to analyze for word and character count"
         spellCheck="false"
       />
       {errorMsg.current ? <Warning errMsg={errorMsg.current} /> : null}

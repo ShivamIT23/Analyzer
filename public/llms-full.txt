@@ -1,0 +1,61 @@
+# WordAnalyzer — Full Reference
+
+> Free, fast, privacy-first online word counter, character counter, and social media character limit checker created by Shivam Gupta (OpnixLabs).
+
+Canonical URL: https://analyzer.shivam-gupta.in/
+Repository: https://github.com/ShivamIT23/Analyzer
+
+## Overview
+
+WordAnalyzer is a lightweight, single-page React + Vite web utility designed for instant text analysis directly in the browser. Users paste or type any text into the editor and immediately receive live counts for words, characters, and remaining characters for popular social media platforms.
+
+## Supported Metrics & Limits
+
+| Metric | Rule / Limit |
+| --- | --- |
+| Words | Split on whitespace (`/\s/`) and excluding empty entries |
+| Characters | Total UTF-16 string length (`text.length`), including spaces and punctuation |
+| Twitter/X | 280 characters max (counts down; turns red when negative) |
+| Facebook | 2,200 characters max (counts down; turns red when negative) |
+
+## Input Validation
+
+To guard against accidental markup or mentions in drafts:
+- Typing or pasting `<script>` strips the tag and displays a warning.
+- Typing or pasting `@` replaces it with a space and displays a warning.
+
+## Privacy & Architecture
+
+- **100% client-side**: All text analysis happens locally in browser memory via React state.
+- **No tracking or text storage**: Text entered into WordAnalyzer is never sent to any server or API.
+- **Tech stack**: React 18, Vite 5, `react-helmet-async` for head/SEO management.
+
+## Frequently Asked Questions
+
+### Is WordAnalyzer free to use?
+Yes. WordAnalyzer is completely free with no sign-up, account, or usage cap.
+
+### Does WordAnalyzer store or upload my text?
+No. All calculations execute locally in your web browser.
+
+### Which social media character limits are tracked?
+WordAnalyzer tracks Twitter/X (280 characters) and Facebook (2,200 characters) in real time and highlights the counter in red when you exceed the limit.
+
+### Are spaces counted as characters?
+Yes. Character count includes letters, numbers, punctuation, and whitespace characters.
+
+## Related Sites & Ecosystem
+
+- [Shivam Gupta](https://shivam-gupta.in) — Personal portfolio and developer projects
+- [OpnixLabs](https://opnixlabs.com) — OpnixLabs official website
+- [OpnixLabs India](https://opnixlabs.in) — OpnixLabs India domain
+- [TrueHook](https://truehook.opnixlabs.com) — TrueHook by OpnixLabs
+- [NoAppMusic](https://noappmusic.online) — NoAppMusic online platform
+
+## Discovery & Metadata
+
+- [llms.txt](https://analyzer.shivam-gupta.in/llms.txt)
+- [sitemap.xml](https://analyzer.shivam-gupta.in/sitemap.xml)
+- [robots.txt](https://analyzer.shivam-gupta.in/robots.txt)
+- [site.webmanifest](https://analyzer.shivam-gupta.in/site.webmanifest)
+- [humans.txt](https://analyzer.shivam-gupta.in/humans.txt)

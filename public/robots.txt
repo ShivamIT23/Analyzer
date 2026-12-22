@@ -1,0 +1,35 @@
+# WordAnalyzer — https://analyzer.shivam-gupta.in
+# AI & LLM summary: https://analyzer.shivam-gupta.in/llms.txt
+
+User-agent: *
+Allow: /
+
+# Search & AI discovery crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://analyzer.shivam-gupta.in/sitemap.xml

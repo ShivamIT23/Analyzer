@@ -3,12 +3,181 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ANALYZER</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800&display=swap"
-      rel="stylesheet"/>
+
+    <!-- Primary SEO (data-rh lets react-helmet-async update without duplicates) -->
+    <title data-rh="true">WordAnalyzer — Free Word Counter &amp; Character Limit Checker</title>
+    <meta
+      data-rh="true"
+      name="description"
+      content="Free online word counter and character counter by Shivam Gupta (OpnixLabs). Track words, characters, and live Twitter/X (280) and Facebook (2200) limits right in your browser."
+    />
+    <meta
+      data-rh="true"
+      name="keywords"
+      content="word analyzer, word counter, character counter, online word count, twitter character limit, x character counter, facebook character limit, text analyzer, social media character counter, free writing tool, shivam gupta, opnixlabs"
+    />
+    <meta data-rh="true" name="author" content="Shivam Gupta" />
+    <meta
+      data-rh="true"
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <meta data-rh="true" name="theme-color" content="#6500a3" />
+    <meta data-rh="true" name="application-name" content="WordAnalyzer" />
+    <meta data-rh="true" name="apple-mobile-web-app-title" content="WordAnalyzer" />
+    <meta data-rh="true" name="apple-mobile-web-app-capable" content="yes" />
+    <meta data-rh="true" name="mobile-web-app-capable" content="yes" />
+
+    <!-- Canonical & Discovery -->
+    <link data-rh="true" rel="canonical" href="https://analyzer.shivam-gupta.in/" />
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
+    <link rel="author" href="https://shivam-gupta.in" />
+    <link rel="me" href="https://opnixlabs.com" />
+    <link rel="me" href="https://opnixlabs.in" />
+    <link rel="me" href="https://truehook.opnixlabs.com" />
+    <link rel="me" href="https://noappmusic.online" />
+    <link rel="alternate" type="text/plain" title="LLMs.txt" href="/llms.txt" />
+
+    <!-- Favicons & App Manifest -->
+    <link data-rh="true" rel="icon" href="/favicon.ico" sizes="any" />
+    <link data-rh="true" rel="shortcut icon" href="https://analyzer.shivam-gupta.in/favicon.ico" type="image/x-icon" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="256x256" href="/icon-256.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Open Graph -->
+    <meta data-rh="true" property="og:type" content="website" />
+    <meta data-rh="true" property="og:site_name" content="WordAnalyzer" />
+    <meta data-rh="true" property="og:url" content="https://analyzer.shivam-gupta.in/" />
+    <meta data-rh="true" property="og:title" content="WordAnalyzer — Free Word Counter &amp; Character Limit Checker" />
+    <meta
+      data-rh="true"
+      property="og:description"
+      content="Free online word counter and character counter by Shivam Gupta (OpnixLabs). Track words, characters, and live Twitter/X (280) and Facebook (2200) limits right in your browser."
+    />
+    <meta data-rh="true" property="og:image" content="https://analyzer.shivam-gupta.in/og-image.png" />
+    <meta data-rh="true" property="og:image:type" content="image/png" />
+    <meta data-rh="true" property="og:image:width" content="1200" />
+    <meta data-rh="true" property="og:image:height" content="630" />
+    <meta
+      data-rh="true"
+      property="og:image:alt"
+      content="WordAnalyzer — Free Word Counter &amp; Character Limit Checker"
+    />
+    <meta data-rh="true" property="og:locale" content="en_US" />
+
+    <!-- Twitter / X Card -->
+    <meta data-rh="true" name="twitter:card" content="summary_large_image" />
+    <meta data-rh="true" name="twitter:url" content="https://analyzer.shivam-gupta.in/" />
+    <meta data-rh="true" name="twitter:title" content="WordAnalyzer — Free Word Counter &amp; Character Limit Checker" />
+    <meta
+      data-rh="true"
+      name="twitter:description"
+      content="Free online word counter and character counter by Shivam Gupta (OpnixLabs). Track words, characters, and live Twitter/X (280) and Facebook (2200) limits right in your browser."
+    />
+    <meta data-rh="true" name="twitter:image" content="https://analyzer.shivam-gupta.in/og-image.png" />
+    <meta
+      data-rh="true"
+      name="twitter:image:alt"
+      content="WordAnalyzer — Free Word Counter &amp; Character Limit Checker"
+    />
+
+    <!-- Fallback JSON-LD for non-JS crawlers -->
+    <script data-rh="true" type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://analyzer.shivam-gupta.in/#website",
+            "url": "https://analyzer.shivam-gupta.in/",
+            "name": "WordAnalyzer",
+            "inLanguage": "en",
+            "publisher": { "@id": "https://analyzer.shivam-gupta.in/#organization" },
+            "author": { "@id": "https://analyzer.shivam-gupta.in/#person" }
+          },
+          {
+            "@type": "WebApplication",
+            "@id": "https://analyzer.shivam-gupta.in/#app",
+            "name": "WordAnalyzer",
+            "url": "https://analyzer.shivam-gupta.in/",
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "Any",
+            "browserRequirements": "Requires JavaScript",
+            "description": "Free online word counter and character counter by Shivam Gupta (OpnixLabs). Track words, characters, and live Twitter/X (280) and Facebook (2200) limits right in your browser.",
+            "image": "https://analyzer.shivam-gupta.in/og-image.png",
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "author": { "@id": "https://analyzer.shivam-gupta.in/#person" },
+            "publisher": { "@id": "https://analyzer.shivam-gupta.in/#organization" },
+            "relatedLink": [
+              "https://shivam-gupta.in",
+              "https://opnixlabs.com",
+              "https://opnixlabs.in",
+              "https://truehook.opnixlabs.com",
+              "https://noappmusic.online"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://analyzer.shivam-gupta.in/#person",
+            "name": "Shivam Gupta",
+            "url": "https://shivam-gupta.in",
+            "sameAs": [
+              "https://shivam-gupta.in",
+              "https://github.com/ShivamIT23",
+              "https://opnixlabs.com"
+            ],
+            "worksFor": { "@id": "https://analyzer.shivam-gupta.in/#organization" }
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://analyzer.shivam-gupta.in/#organization",
+            "name": "OpnixLabs",
+            "url": "https://opnixlabs.com",
+            "sameAs": [
+              "https://opnixlabs.com",
+              "https://opnixlabs.in",
+              "https://truehook.opnixlabs.com",
+              "https://noappmusic.online"
+            ]
+          }
+        ]
+      }
+    </script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
     <div id="root"></div>
+    <noscript>
+      <main>
+        <h1>WordAnalyzer — Free Word Counter &amp; Character Limit Checker</h1>
+        <p>
+          Analyze words, characters, and social media limits for Twitter/X (280 characters)
+          and Facebook (2,200 characters) instantly in your browser. Please enable JavaScript
+          to use the interactive word analyzer.
+        </p>
+        <p>
+          More from <a href="https://shivam-gupta.in">Shivam Gupta</a> &amp;
+          <a href="https://opnixlabs.com">OpnixLabs</a>:
+          <a href="https://opnixlabs.in">OpnixLabs India</a>,
+          <a href="https://truehook.opnixlabs.com">TrueHook</a>,
+          <a href="https://noappmusic.online">NoAppMusic</a>.
+        </p>
+      </main>
+    </noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

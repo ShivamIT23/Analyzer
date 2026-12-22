@@ -1,0 +1,29 @@
+# WordAnalyzer
+
+> Free, fast, privacy-first online word counter, character counter, and social media character limit checker by Shivam Gupta and OpnixLabs.
+
+WordAnalyzer (`https://analyzer.shivam-gupta.in`) runs entirely in the browser with no server uploads, helping writers, marketers, and developers count words and characters in real time and stay within Twitter/X (280 characters) and Facebook (2,200 characters) limits.
+
+## Key Features
+
+- Real-time word count (whitespace-delimited)
+- Real-time character count
+- Remaining character counter for Twitter/X (280-character limit)
+- Remaining character counter for Facebook (2,200-character limit)
+- Visual over-limit warning when exceeding platform character limits
+- Instant input sanitization warnings for `<script>` tags and `@` symbols
+- 100% client-side execution — text never leaves your browser
+
+## Creator & Ecosystem
+
+- [Shivam Gupta](https://shivam-gupta.in): Creator portfolio and projects
+- [OpnixLabs](https://opnixlabs.com): OpnixLabs official website and software studio
+- [OpnixLabs India](https://opnixlabs.in): OpnixLabs India portal
+- [TrueHook](https://truehook.opnixlabs.com): TrueHook by OpnixLabs
+- [NoAppMusic](https://noappmusic.online): NoAppMusic web app
+
+## Optional
+
+- [Full LLM Documentation](https://analyzer.shivam-gupta.in/llms-full.txt): Detailed overview, limits, architecture, and FAQ
+- [Sitemap](https://analyzer.shivam-gupta.in/sitemap.xml): XML sitemap
+- [Robots Policy](https://analyzer.shivam-gupta.in/robots.txt): Crawler directives

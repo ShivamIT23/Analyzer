@@ -1,0 +1,17 @@
+/* TEAM */
+Creator: Shivam Gupta
+Site: https://shivam-gupta.in
+Organization: OpnixLabs
+Organization Site: https://opnixlabs.com
+India Site: https://opnixlabs.in
+
+/* ECOSYSTEM */
+TrueHook: https://truehook.opnixlabs.com
+NoAppMusic: https://noappmusic.online
+
+/* SITE */
+Name: WordAnalyzer
+URL: https://analyzer.shivam-gupta.in
+Standards: HTML5, CSS3, Schema.org JSON-LD, Open Graph, Twitter Cards, llms.txt
+Stack: React 18, Vite 5, react-helmet-async
+Last update: 2026/12/22
