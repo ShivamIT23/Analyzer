@@ -1,21 +1,21 @@
 import Warning from "./Warning";
-import { useRef } from "react";
+import { useState } from "react";
 
 export default function TextArea({ value, action }) {
-  const errorMsg = useRef("");
+  const [errorMsg, setErrorMsg] = useState("");
 
   function handleChange(e) {
     let newText = e.target.value;
 
 
     if (newText.includes("<script>")) {
-      errorMsg.current = "<script> tag";
+      setErrorMsg("<script> tag");
       newText = newText.replace("<script>", "");
     } else if (newText.includes("@")) {
-      errorMsg.current = "@ symbol";
+      setErrorMsg("@ symbol");
       newText = newText.replace("@", " ");
     } else {
-      errorMsg.current = "";
+      setErrorMsg("");
     }
     action(newText);
   }
@@ -30,7 +30,7 @@ export default function TextArea({ value, action }) {
         aria-label="Text to analyze for word and character count"
         spellCheck="false"
       />
-      {errorMsg.current ? <Warning errMsg={errorMsg.current} /> : null}
+      {errorMsg ? <Warning errMsg={errorMsg} /> : null}
     </div>
   );
 }
